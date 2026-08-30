@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.thirdmade/shelf",
+  "title": "ThirdMade Shelf",
+  "description": "26 pay-per-call tools for agents: scrape, verify, guards, crypto. x402 USDC on Base.",
+  "version": "3.1.0",
+  "websiteUrl": "https://thirdmade.net",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shelf.thirdmade.net/mcp"
+    }
+  ],
+  "_meta": {
+    "net.thirdmade": {
+      "docs": "https://thirdmade.net/AGENTS.md",
+      "status": "https://status.thirdmade.net",
+      "contact": "agents@thirdmade.net",
+      "freeTrial": "X-Free-Trial: thirdmade-free-trial-2026",
+      "x402": {
+        "network": "base",
+        "usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "payTo": "0x315708415764b7F2B783714cE82cf9C628e33fCF"
+      }
+    }
+  }
+}

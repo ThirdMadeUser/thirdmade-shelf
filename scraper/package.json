@@ -1,0 +1,31 @@
+{
+  "name": "x402-scraper-demo",
+  "version": "0.2.0",
+  "private": true,
+  "description": "x402 v2 pay-per-call scraper on Base mainnet with Bazaar discovery extension",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.55.0",
+    "@noble/curves": "^2.4.0",
+    "@x402/core": "^2.24.0",
+    "@x402/evm": "^2.24.0",
+    "@x402/extensions": "^2.24.0",
+    "@x402/hono": "^2.24.0",
+    "@x402/svm": "^2.24.0",
+    "hono": "^4.13.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260830.1",
+    "typescript": "^5.7.3",
+    "wrangler": "^4.0.0"
+  },
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

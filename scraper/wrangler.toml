@@ -1,0 +1,20 @@
+name = "x402-scraper-demo"
+main = "src/index.ts"
+compatibility_date = "2026-08-29"
+compatibility_flags = ["nodejs_compat"]
+
+# Force the web build of uncrypto (Workers have globalThis.crypto; the node
+# build resolves under CJS bundling and its webcrypto shim fails on workerd).
+[alias]
+"uncrypto" = "./stubs/uncrypto-web.js"
+"@x402/svm/exact/client" = "./stubs/svm-stub.js"
+"@x402/svm/exact/v1/client" = "./stubs/svm-stub.js"
+"@x402/svm/exact/server" = "./stubs/svm-stub.js"
+"@x402/svm/exact/v1/server" = "./stubs/svm-stub.js"
+"@x402/avm/exact/client" = "./stubs/svm-stub.js"
+"@x402/avm/exact/server" = "./stubs/svm-stub.js"
+
+# Base MAINNET. PAY_TO as a plain var (wrangler deploys reset dashboard-set
+# bindings, so declare it here). CDP creds are Worker secrets set via API.
+[vars]
+PAY_TO = "0x315708415764b7F2B783714cE82cf9C628e33fCF"
